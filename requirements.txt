@@ -2,8 +2,4 @@ streamlit
 pandas
 scikit-learn
 joblib
-<<<<<<< HEAD
 numpy
-=======
-numpy
->>>>>>> cd8aa2c8ce6d5cd44dc5bc7d45d0ae8604994f9a
