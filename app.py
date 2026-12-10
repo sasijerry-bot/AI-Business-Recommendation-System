@@ -18,6 +18,7 @@ st.set_page_config(
 # ============================
 # Background Image Function
 # ============================
+
 def add_bg(image_file):
     with open(image_file, "rb") as image:
         encoded = base64.b64encode(image.read()).decode()
@@ -34,7 +35,7 @@ def add_bg(image_file):
     """, unsafe_allow_html=True)
 # Display Logo
 st.image("assets/logo.webp", width=120)
-st.image("assets/banner.webp", use_container_width=True)
+st.image("assets/banner.webp",width="stretch" )
 
 # Load the background
 add_bg("assets/new.png")
